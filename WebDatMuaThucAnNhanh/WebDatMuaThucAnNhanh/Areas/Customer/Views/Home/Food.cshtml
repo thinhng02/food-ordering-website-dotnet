@@ -1,0 +1,72 @@
+﻿
+@{
+    ViewData["Title"] = "Food";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+
+@model IEnumerable<ThucAn>
+<!-- Breadcrumb Start -->
+<div class="breadcrumb-wrap">
+    <div class="container-fluid">
+        <ul class="breadcrumb">
+            <li class="breadcrumb-item"><a asp-area="Customer" asp-controller="Home" asp-action="Index">Home</a></li>
+            <li class="breadcrumb-item active">Food</li>
+        </ul>
+    </div>
+</div>
+<!-- Breadcrumb End -->
+<!-- Product List Start -->
+<div class="product-view">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <div class="row">
+
+                    @foreach (var thucan in Model)
+                    {
+                        <div class="col-md-3">
+                            <div class="product-item">
+                                <div class="product-title">
+                                    <a asp-area="Customer" asp-action="Details" asp-route-thucanId="@thucan.Id">@thucan.Name</a>
+                                    
+                                </div>
+                                <div class="product-image">
+                                    <a asp-action="Details" asp-route-thucanId="@thucan.Id">
+                                        <img src=" @thucan.ImageUrl" alt="Food Image" />
+                                    </a>
+
+                                </div>
+                                <div class="product-price">
+                                    <h3><span>VND</span>@thucan.Price</h3>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+        
+        <!-- Product List End -->
+
+ 
+
+
+        <!-- Brand Start -->
+        <div class="brand">
+            <div class="container-fluid">
+                <div class="brand-slider">
+                    <div class="brand-item"><img src="~/img/brand-1.png" alt=""></div>
+                    <div class="brand-item"><img src="~/img/brand-2.png" alt=""></div>
+                    <div class="brand-item"><img src="~/img/brand-3.png" alt=""></div>
+                    <div class="brand-item"><img src="~/img/brand-4.png" alt=""></div>
+                    <div class="brand-item"><img src="~/img/brand-5.png" alt=""></div>
+                    <div class="brand-item"><img src="~/img/brand-6.png" alt=""></div>
+                </div>
+            </div>
+        </div>
+        <!-- Brand End -->
+
+

@@ -1,0 +1,1425 @@
+{
+  "Files": [
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\obj\\Debug\\net6.0\\scopedcss\\projectbundle\\WebDatMuaThucAnNhanh.bundle.scp.css",
+      "PackagePath": "staticwebassets\\WebDatMuaThucAnNhanh.bundle.scp.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\css\\demo.css",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\css\\demo.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\avatars\\1.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\avatars\\1.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\avatars\\5.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\avatars\\5.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\avatars\\6.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\avatars\\6.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\avatars\\7.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\avatars\\7.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\backgrounds\\18.jpg",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\backgrounds\\18.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\elements\\1.jpg",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\elements\\1.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\elements\\11.jpg",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\elements\\11.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\elements\\12.jpg",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\elements\\12.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\elements\\13.jpg",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\elements\\13.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\elements\\17.jpg",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\elements\\17.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\elements\\18.jpg",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\elements\\18.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\elements\\19.jpg",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\elements\\19.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\elements\\2.jpg",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\elements\\2.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\elements\\20.jpg",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\elements\\20.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\elements\\3.jpg",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\elements\\3.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\elements\\4.jpg",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\elements\\4.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\elements\\5.jpg",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\elements\\5.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\elements\\7.jpg",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\elements\\7.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\favicon\\favicon.ico",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\favicon\\favicon.ico"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\icons\\brands\\asana.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\icons\\brands\\asana.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\icons\\brands\\behance.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\icons\\brands\\behance.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\icons\\brands\\dribbble.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\icons\\brands\\dribbble.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\icons\\brands\\facebook.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\icons\\brands\\facebook.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\icons\\brands\\github.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\icons\\brands\\github.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\icons\\brands\\google.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\icons\\brands\\google.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\icons\\brands\\instagram.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\icons\\brands\\instagram.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\icons\\brands\\mailchimp.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\icons\\brands\\mailchimp.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\icons\\brands\\slack.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\icons\\brands\\slack.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\icons\\brands\\twitter.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\icons\\brands\\twitter.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\icons\\unicons\\cc-primary.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\icons\\unicons\\cc-primary.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\icons\\unicons\\cc-success.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\icons\\unicons\\cc-success.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\icons\\unicons\\cc-warning.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\icons\\unicons\\cc-warning.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\icons\\unicons\\chart-success.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\icons\\unicons\\chart-success.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\icons\\unicons\\chart.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\icons\\unicons\\chart.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\icons\\unicons\\paypal.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\icons\\unicons\\paypal.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\icons\\unicons\\wallet-info.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\icons\\unicons\\wallet-info.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\icons\\unicons\\wallet.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\icons\\unicons\\wallet.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\illustrations\\girl-doing-yoga-light.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\illustrations\\girl-doing-yoga-light.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\illustrations\\man-with-laptop-light.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\illustrations\\man-with-laptop-light.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\illustrations\\page-misc-error-light.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\illustrations\\page-misc-error-light.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\layouts\\layout-container-light.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\layouts\\layout-container-light.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\layouts\\layout-fluid-light.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\layouts\\layout-fluid-light.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\layouts\\layout-without-menu-light.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\layouts\\layout-without-menu-light.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\img\\layouts\\layout-without-navbar-light.png",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\img\\layouts\\layout-without-navbar-light.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\js\\config.js",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\js\\config.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\js\\dashboards-analytics.js",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\js\\dashboards-analytics.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\js\\extended-ui-perfect-scrollbar.js",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\js\\extended-ui-perfect-scrollbar.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\js\\form-basic-inputs.js",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\js\\form-basic-inputs.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\js\\main.js",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\js\\main.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\js\\pages-account-settings-account.js",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\js\\pages-account-settings-account.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\js\\ui-modals.js",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\js\\ui-modals.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\js\\ui-popover.js",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\js\\ui-popover.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\js\\ui-toasts.js",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\js\\ui-toasts.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\css\\core.css",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\css\\core.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\css\\pages\\page-account-settings.css",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\css\\pages\\page-account-settings.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\css\\pages\\page-auth.css",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\css\\pages\\page-auth.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\css\\pages\\page-icons.css",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\css\\pages\\page-icons.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\css\\pages\\page-misc.css",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\css\\pages\\page-misc.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\css\\theme-default.css",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\css\\theme-default.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\fonts\\boxicons.css",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\fonts\\boxicons.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\fonts\\boxicons\\boxicons.eot",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\fonts\\boxicons\\boxicons.eot"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\fonts\\boxicons\\boxicons.svg",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\fonts\\boxicons\\boxicons.svg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\fonts\\boxicons\\boxicons.ttf",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\fonts\\boxicons\\boxicons.ttf"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\fonts\\boxicons\\boxicons.woff",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\fonts\\boxicons\\boxicons.woff"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\fonts\\boxicons\\boxicons.woff2",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\fonts\\boxicons\\boxicons.woff2"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\js\\bootstrap.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\js\\helpers.js",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\js\\helpers.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\js\\menu.js",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\js\\menu.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\libs\\apex-charts\\apex-charts.css",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\libs\\apex-charts\\apex-charts.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\libs\\apex-charts\\apexcharts.js",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\libs\\apex-charts\\apexcharts.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\libs\\highlight\\highlight-github.css",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\libs\\highlight\\highlight-github.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\libs\\highlight\\highlight.css",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\libs\\highlight\\highlight.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\libs\\highlight\\highlight.js",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\libs\\highlight\\highlight.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\libs\\jquery\\jquery.js",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\libs\\jquery\\jquery.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\libs\\masonry\\masonry.js",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\libs\\masonry\\masonry.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\libs\\perfect-scrollbar\\perfect-scrollbar.css",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\libs\\perfect-scrollbar\\perfect-scrollbar.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\libs\\perfect-scrollbar\\perfect-scrollbar.js",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\libs\\perfect-scrollbar\\perfect-scrollbar.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\assets\\vendor\\libs\\popper\\popper.js",
+      "PackagePath": "staticwebassets\\adlayout\\assets\\vendor\\libs\\popper\\popper.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\fonts\\boxicons.scss",
+      "PackagePath": "staticwebassets\\adlayout\\fonts\\boxicons.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\auth-forgot-password-basic.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\auth-forgot-password-basic.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\auth-login-basic.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\auth-login-basic.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\auth-register-basic.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\auth-register-basic.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\cards-basic.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\cards-basic.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\extended-ui-perfect-scrollbar.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\extended-ui-perfect-scrollbar.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\extended-ui-text-divider.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\extended-ui-text-divider.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\form-layouts-horizontal.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\form-layouts-horizontal.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\form-layouts-vertical.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\form-layouts-vertical.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\forms-basic-inputs.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\forms-basic-inputs.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\forms-input-groups.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\forms-input-groups.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\icons-boxicons.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\icons-boxicons.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\index.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\index.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\layouts-blank.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\layouts-blank.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\layouts-container.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\layouts-container.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\layouts-fluid.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\layouts-fluid.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\layouts-without-menu.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\layouts-without-menu.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\layouts-without-navbar.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\layouts-without-navbar.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\pages-account-settings-account.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\pages-account-settings-account.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\pages-account-settings-connections.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\pages-account-settings-connections.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\pages-account-settings-notifications.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\pages-account-settings-notifications.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\pages-misc-error.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\pages-misc-error.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\pages-misc-under-maintenance.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\pages-misc-under-maintenance.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\tables-basic.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\tables-basic.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\ui-accordion.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\ui-accordion.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\ui-alerts.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\ui-alerts.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\ui-badges.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\ui-badges.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\ui-buttons.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\ui-buttons.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\ui-carousel.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\ui-carousel.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\ui-collapse.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\ui-collapse.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\ui-dropdowns.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\ui-dropdowns.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\ui-footer.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\ui-footer.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\ui-list-groups.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\ui-list-groups.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\ui-modals.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\ui-modals.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\ui-navbar.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\ui-navbar.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\ui-offcanvas.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\ui-offcanvas.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\ui-pagination-breadcrumbs.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\ui-pagination-breadcrumbs.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\ui-progress.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\ui-progress.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\ui-spinners.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\ui-spinners.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\ui-tabs-pills.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\ui-tabs-pills.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\ui-toasts.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\ui-toasts.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\ui-tooltips-popovers.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\ui-tooltips-popovers.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\html\\ui-typography.html",
+      "PackagePath": "staticwebassets\\adlayout\\html\\ui-typography.html"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\adlayout\\js\\bootstrap.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\js\\helpers.js",
+      "PackagePath": "staticwebassets\\adlayout\\js\\helpers.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\js\\menu.js",
+      "PackagePath": "staticwebassets\\adlayout\\js\\menu.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\libs\\apex-charts\\apex-charts.scss",
+      "PackagePath": "staticwebassets\\adlayout\\libs\\apex-charts\\apex-charts.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\libs\\apex-charts\\apexcharts.js",
+      "PackagePath": "staticwebassets\\adlayout\\libs\\apex-charts\\apexcharts.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\libs\\highlight\\highlight-github.scss",
+      "PackagePath": "staticwebassets\\adlayout\\libs\\highlight\\highlight-github.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\libs\\highlight\\highlight.js",
+      "PackagePath": "staticwebassets\\adlayout\\libs\\highlight\\highlight.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\libs\\highlight\\highlight.scss",
+      "PackagePath": "staticwebassets\\adlayout\\libs\\highlight\\highlight.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\libs\\jquery\\jquery.js",
+      "PackagePath": "staticwebassets\\adlayout\\libs\\jquery\\jquery.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\libs\\masonry\\masonry.js",
+      "PackagePath": "staticwebassets\\adlayout\\libs\\masonry\\masonry.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\libs\\perfect-scrollbar\\perfect-scrollbar.js",
+      "PackagePath": "staticwebassets\\adlayout\\libs\\perfect-scrollbar\\perfect-scrollbar.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\libs\\perfect-scrollbar\\perfect-scrollbar.scss",
+      "PackagePath": "staticwebassets\\adlayout\\libs\\perfect-scrollbar\\perfect-scrollbar.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\libs\\popper\\popper.js",
+      "PackagePath": "staticwebassets\\adlayout\\libs\\popper\\popper.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_accordion.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_accordion.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_alert.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_alert.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_badge.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_badge.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_breadcrumb.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_breadcrumb.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_button-group.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_button-group.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_buttons.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_buttons.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_card.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_card.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_carousel.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_carousel.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_close.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_close.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_dropdown.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_dropdown.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_forms.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_forms.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_functions.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_functions.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_include.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_include.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_list-group.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_list-group.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_mixins.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_mixins.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_modal.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_modal.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_nav.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_nav.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_navbar.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_navbar.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_offcanvas.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_offcanvas.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_pagination.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_pagination.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_popover.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_popover.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_progress.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_progress.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_reboot.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_reboot.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_root.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_root.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_spinners.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_spinners.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_tables.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_tables.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_toasts.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_toasts.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_tooltip.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_tooltip.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_type.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_type.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_utilities-ltr.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_utilities-ltr.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_utilities.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_utilities.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\_variables.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\_variables.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\forms\\_floating-labels.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\forms\\_floating-labels.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\forms\\_form-control.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\forms\\_form-control.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\forms\\_form-range.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\forms\\_form-range.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\forms\\_form-select.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\forms\\_form-select.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\forms\\_input-group.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\forms\\_input-group.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\forms\\_labels.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\forms\\_labels.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\forms\\_validation.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\forms\\_validation.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\mixins\\_alert.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\mixins\\_alert.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\mixins\\_badge.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\mixins\\_badge.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\mixins\\_buttons.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\mixins\\_buttons.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\mixins\\_caret.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\mixins\\_caret.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\mixins\\_dropdown.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\mixins\\_dropdown.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\mixins\\_forms.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\mixins\\_forms.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\mixins\\_list-group.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\mixins\\_list-group.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\mixins\\_misc.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\mixins\\_misc.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\mixins\\_navs.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\mixins\\_navs.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\mixins\\_pagination.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\mixins\\_pagination.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\mixins\\_progress.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\mixins\\_progress.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\mixins\\_table-variants.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\mixins\\_table-variants.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap-extended\\mixins\\_toasts.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap-extended\\mixins\\_toasts.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_bootstrap.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_bootstrap.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_colors.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_colors.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_components.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_components.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_components\\_app-brand.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_components\\_app-brand.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_components\\_avatar.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_components\\_avatar.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_components\\_base.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_components\\_base.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_components\\_common.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_components\\_common.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_components\\_footer.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_components\\_footer.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_components\\_include.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_components\\_include.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_components\\_layout.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_components\\_layout.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_components\\_menu.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_components\\_menu.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_components\\_mixins.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_components\\_mixins.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_components\\_text-divider.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_components\\_text-divider.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_components\\_variables.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_components\\_variables.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_components\\mixins\\_app-brand.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_components\\mixins\\_app-brand.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_components\\mixins\\_avatar.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_components\\mixins\\_avatar.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_components\\mixins\\_footer.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_components\\mixins\\_footer.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_components\\mixins\\_menu.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_components\\mixins\\_menu.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_components\\mixins\\_misc.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_components\\mixins\\_misc.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_components\\mixins\\_navbar.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_components\\mixins\\_navbar.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_components\\mixins\\_text-divider.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_components\\mixins\\_text-divider.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_custom-variables\\_bootstrap-extended.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_custom-variables\\_bootstrap-extended.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_custom-variables\\_components.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_custom-variables\\_components.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_custom-variables\\_libs.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_custom-variables\\_libs.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_custom-variables\\_pages.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_custom-variables\\_pages.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_custom-variables\\_support.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_custom-variables\\_support.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_theme\\_common.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_theme\\_common.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\_theme\\_theme.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\_theme\\_theme.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\core.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\core.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\pages\\page-account-settings.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\pages\\page-account-settings.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\pages\\page-auth.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\pages\\page-auth.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\pages\\page-icons.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\pages\\page-icons.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\pages\\page-misc.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\pages\\page-misc.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\scss\\theme-default.scss",
+      "PackagePath": "staticwebassets\\adlayout\\scss\\theme-default.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\tasks\\build.js",
+      "PackagePath": "staticwebassets\\adlayout\\tasks\\build.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\adlayout\\tasks\\prod.js",
+      "PackagePath": "staticwebassets\\adlayout\\tasks\\prod.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\css\\style.css",
+      "PackagePath": "staticwebassets\\css\\style.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\brand-1.png",
+      "PackagePath": "staticwebassets\\img\\brand-1.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\brand-2.png",
+      "PackagePath": "staticwebassets\\img\\brand-2.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\brand-3.png",
+      "PackagePath": "staticwebassets\\img\\brand-3.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\brand-4.png",
+      "PackagePath": "staticwebassets\\img\\brand-4.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\brand-5.png",
+      "PackagePath": "staticwebassets\\img\\brand-5.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\brand-6.png",
+      "PackagePath": "staticwebassets\\img\\brand-6.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\category1.jpg",
+      "PackagePath": "staticwebassets\\img\\category1.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\category2.jpg",
+      "PackagePath": "staticwebassets\\img\\category2.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\category3.jpg",
+      "PackagePath": "staticwebassets\\img\\category3.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\category4.jpg",
+      "PackagePath": "staticwebassets\\img\\category4.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\category5.jpg",
+      "PackagePath": "staticwebassets\\img\\category5.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\category6.jpg",
+      "PackagePath": "staticwebassets\\img\\category6.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\category7.jpg",
+      "PackagePath": "staticwebassets\\img\\category7.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\category8.jpg",
+      "PackagePath": "staticwebassets\\img\\category8.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\fastfood-1.png",
+      "PackagePath": "staticwebassets\\img\\fastfood-1.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\fastfood-10.jpg",
+      "PackagePath": "staticwebassets\\img\\fastfood-10.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\fastfood-11.jpg",
+      "PackagePath": "staticwebassets\\img\\fastfood-11.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\fastfood-12.jpg",
+      "PackagePath": "staticwebassets\\img\\fastfood-12.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\fastfood-2.png",
+      "PackagePath": "staticwebassets\\img\\fastfood-2.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\fastfood-3.png",
+      "PackagePath": "staticwebassets\\img\\fastfood-3.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\fastfood-4.png",
+      "PackagePath": "staticwebassets\\img\\fastfood-4.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\fastfood-5.png",
+      "PackagePath": "staticwebassets\\img\\fastfood-5.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\fastfood-6.png",
+      "PackagePath": "staticwebassets\\img\\fastfood-6.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\fastfood-7.png",
+      "PackagePath": "staticwebassets\\img\\fastfood-7.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\fastfood-8.jpg",
+      "PackagePath": "staticwebassets\\img\\fastfood-8.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\fastfood-9.png",
+      "PackagePath": "staticwebassets\\img\\fastfood-9.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\foodbg.jpg",
+      "PackagePath": "staticwebassets\\img\\foodbg.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\godaddy.svg",
+      "PackagePath": "staticwebassets\\img\\godaddy.svg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\logo1.png",
+      "PackagePath": "staticwebassets\\img\\logo1.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\norton.svg",
+      "PackagePath": "staticwebassets\\img\\norton.svg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\nuoc1.png",
+      "PackagePath": "staticwebassets\\img\\nuoc1.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\nuoc2.png",
+      "PackagePath": "staticwebassets\\img\\nuoc2.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\nuoc3.jpg",
+      "PackagePath": "staticwebassets\\img\\nuoc3.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\payment-method.png",
+      "PackagePath": "staticwebassets\\img\\payment-method.png"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\slider1.jpg",
+      "PackagePath": "staticwebassets\\img\\slider1.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\slider2.jpg",
+      "PackagePath": "staticwebassets\\img\\slider2.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\slider3.jpg",
+      "PackagePath": "staticwebassets\\img\\slider3.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\snack1.jpg",
+      "PackagePath": "staticwebassets\\img\\snack1.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\snack2.jpg",
+      "PackagePath": "staticwebassets\\img\\snack2.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\snack3.jpg",
+      "PackagePath": "staticwebassets\\img\\snack3.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\snack4.jpg",
+      "PackagePath": "staticwebassets\\img\\snack4.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\snack5.jpg",
+      "PackagePath": "staticwebassets\\img\\snack5.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\ssl.svg",
+      "PackagePath": "staticwebassets\\img\\ssl.svg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\trangmieng1.jpg",
+      "PackagePath": "staticwebassets\\img\\trangmieng1.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\trangmieng2.jpg",
+      "PackagePath": "staticwebassets\\img\\trangmieng2.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\trangmieng3.jpg",
+      "PackagePath": "staticwebassets\\img\\trangmieng3.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\trangmieng4.jpg",
+      "PackagePath": "staticwebassets\\img\\trangmieng4.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\img\\trangmieng5.jpg",
+      "PackagePath": "staticwebassets\\img\\trangmieng5.jpg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\js\\main.js",
+      "PackagePath": "staticwebassets\\js\\main.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\easing\\easing.js",
+      "PackagePath": "staticwebassets\\lib\\easing\\easing.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\easing\\easing.min.js",
+      "PackagePath": "staticwebassets\\lib\\easing\\easing.min.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\slick\\ajax-loader.gif",
+      "PackagePath": "staticwebassets\\lib\\slick\\ajax-loader.gif"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\slick\\config.rb",
+      "PackagePath": "staticwebassets\\lib\\slick\\config.rb"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\slick\\fonts\\slick.eot",
+      "PackagePath": "staticwebassets\\lib\\slick\\fonts\\slick.eot"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\slick\\fonts\\slick.svg",
+      "PackagePath": "staticwebassets\\lib\\slick\\fonts\\slick.svg"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\slick\\fonts\\slick.ttf",
+      "PackagePath": "staticwebassets\\lib\\slick\\fonts\\slick.ttf"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\slick\\fonts\\slick.woff",
+      "PackagePath": "staticwebassets\\lib\\slick\\fonts\\slick.woff"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\slick\\slick-theme.css",
+      "PackagePath": "staticwebassets\\lib\\slick\\slick-theme.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\slick\\slick-theme.less",
+      "PackagePath": "staticwebassets\\lib\\slick\\slick-theme.less"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\slick\\slick-theme.scss",
+      "PackagePath": "staticwebassets\\lib\\slick\\slick-theme.scss"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\slick\\slick.css",
+      "PackagePath": "staticwebassets\\lib\\slick\\slick.css"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\slick\\slick.js",
+      "PackagePath": "staticwebassets\\lib\\slick\\slick.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\slick\\slick.less",
+      "PackagePath": "staticwebassets\\lib\\slick\\slick.less"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\slick\\slick.min.js",
+      "PackagePath": "staticwebassets\\lib\\slick\\slick.min.js"
+    },
+    {
+      "Id": "E:\\DACN\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\WebDatMuaThucAnNhanh\\wwwroot\\lib\\slick\\slick.scss",
+      "PackagePath": "staticwebassets\\lib\\slick\\slick.scss"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.WebDatMuaThucAnNhanh.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.build.WebDatMuaThucAnNhanh.props",
+      "PackagePath": "build\\WebDatMuaThucAnNhanh.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildMultiTargeting.WebDatMuaThucAnNhanh.props",
+      "PackagePath": "buildMultiTargeting\\WebDatMuaThucAnNhanh.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildTransitive.WebDatMuaThucAnNhanh.props",
+      "PackagePath": "buildTransitive\\WebDatMuaThucAnNhanh.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

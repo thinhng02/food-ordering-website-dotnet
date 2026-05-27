@@ -1,0 +1,70 @@
+﻿
+@{
+    ViewData["Title"] = "ThanhToan";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@model GioHangViewModel
+<!-- Breadcrumb Start -->
+<div class="breadcrumb-wrap">
+    <div class="container-fluid">
+        <ul class="breadcrumb">
+            <li class="breadcrumb-item"><a asp-area="Customer" asp-controller="Home" asp-action="Index">Home</a></li>
+            <li class="breadcrumb-item"><a asp-area="Customer" asp-controller="GioHang" asp-action="Index">Cart</a></li>
+            <li class="breadcrumb-item active">Checkout</li>
+        </ul>
+    </div>
+</div>
+<!-- Breadcrumb End -->
+<!-- Checkout Start -->
+<form action="ThanhToan" method="post">
+    @Html.AntiForgeryToken()
+    <div class="cart-page">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="cart-page-inner">
+                        <h4>Billing Address</h4>
+                        <label>Name</label>
+                        <input asp-for="HoaDon.Name" class="form-control" type="text" placeholder="Name" required>
+                        <label>Mobile No</label>
+                        <input asp-for="HoaDon.PhoneNumber" class="form-control" type="text" placeholder="Mobile Number" required>
+                        <label>Address</label>
+                        <input asp-for="HoaDon.Address" class="form-control" type="text" placeholder="Address" required>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="cart-page-inner">
+                        <div class="row">
+
+                            <div class="col-md-12">
+                                <table>
+                                    @foreach (var item in Model.DsGioHang)
+                                    {
+                                        <tr>
+                                            <td><a href="#">@item.ThucAn.Name</a></td>
+                                            <td> : @String.Format("{0:0,0}",item.FoodPrice) VND</td>
+                                        </tr>
+                                    }
+                                    <tr class="summary-subtotal">
+                                        <td>Total</td>
+                                        <td> : @String.Format("{0:0,0}",Model.HoaDon.Total) VND</td>
+                                    </tr>
+                                </table>
+                                <button type="submit" class="btn btn-outline-primary-2">
+                                    <span class="btn-text">Place Order</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</form>
+
+
+
+
+<!-- Checkout End -->
+

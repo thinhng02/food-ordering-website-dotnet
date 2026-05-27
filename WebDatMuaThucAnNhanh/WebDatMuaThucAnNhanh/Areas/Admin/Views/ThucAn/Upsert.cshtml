@@ -1,0 +1,63 @@
+﻿
+@{
+    ViewData["Title"] = "Upsert";
+    Layout = "~/Views/Shared/_LayoutAdmin.cshtml";
+}
+@model ThucAn
+<div class="container">
+    <form method="post" asp-action="Upsert">
+        <div class="form-group">
+            <label asp-for="Name">Tên thức ăn</label>
+            <input asp-for="Name" type="text" class="form-control" />
+            <span asp-validation-for="Name" class="text-danger"></span>
+        </div>
+
+        <div class="form-group">
+            <label asp-for="Price">Giá</label>
+            <input asp-for="Price" type="text" class="form-control" />
+            <span asp-validation-for="Price" class="text-danger"></span>
+        </div>
+
+        <div class="form-group">
+            <label asp-for="ImageUrl">Hình ảnh</label>
+            <div>
+                <input asp-for="ImageUrl" type="text" class="form-control" id="imageUrlInput" />
+                <span asp-validation-for="ImageUrl" class="text-danger"></span>
+            </div>
+            <div>
+                <input type="file" id="fileInput" style="display: none;" accept="image/*" />
+                <button type="button" id="chooseFileBtn" class="btn btn-primary">Chọn từ máy</button>
+            </div>
+        </div>
+
+        
+        <div class="form-group">
+            <label asp-for="LoaiId">Loại</label>
+            <select asp-for="LoaiId" asp-items="@ViewBag.LSTLoai" class="form-control">
+                <option disabled>Chọn loại thức ăn</option>
+            </select>
+            <span asp-validation-for="LoaiId" class="text-danger"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">@(Model.Id == 0 ? "Thêm mới" : "Lưu")</button>
+        <a asp-action="Index" class="btn btn-secondary">Hủy</a>
+    </form>
+</div>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        document.getElementById("chooseFileBtn").addEventListener("click", function () {
+            document.getElementById("fileInput").click();
+        });
+
+        document.getElementById("fileInput").addEventListener("change", function (e) {
+            var file = e.target.files[0];
+            var imageUrlInput = document.getElementById('imageUrlInput');
+
+            var filePath = '/img/' + file.name; // Đường dẫn của file ảnh
+            imageUrlInput.value = filePath; // Gán đường dẫn vào trường nhập text
+
+            
+        });
+    });
+</script>

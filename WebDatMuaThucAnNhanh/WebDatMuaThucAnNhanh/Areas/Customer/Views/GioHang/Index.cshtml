@@ -1,0 +1,105 @@
+﻿
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+@model GioHangViewModel
+<!-- Breadcrumb Start -->
+<div class="breadcrumb-wrap">
+    <div class="container-fluid">
+        <ul class="breadcrumb">
+            <li class="breadcrumb-item"><a asp-area="Customer" asp-controller="Home" asp-action="Index">Home</a></li>
+            <li class="breadcrumb-item"><a asp-area="Customer" asp-controller="Home" asp-action="Food">Food</a></li>
+            <li class="breadcrumb-item active">Cart</li>
+        </ul>
+    </div>
+</div>
+<!-- Breadcrumb End -->
+<!-- Cart Start -->
+<div class="cart-page">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-lg-8">
+                <div class="cart-page-inner">
+                    <div class="table-responsive">
+                        <table class="table table-cart">
+                            <thead class="thead">
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Price</th>
+                                    <th>Quantity</th>
+                                    <th>Total</th>
+                                    <th>Remove</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in Model.DsGioHang)
+                                {
+                                    <tr>
+                                        <td>
+                                            <div class="img">
+                                                <img src="@item.ThucAn.ImageUrl" alt="Image">
+                                                <p>@item.ThucAn.Name</p>
+                                            </div>
+                                        </td>
+                                        <td class="price-col">@String.Format("{0:0,0}", item.ThucAn.Price) VND</td>
+                                        <td class="quantity-col">
+
+
+
+
+                                            <div class="cart-product-quantity">
+                                                <div class="input-group-prepend">
+                                                    <a asp-action="Giam" asp-route-giohangId="@item.Id" style="min-width: 26px"
+                                                       class="btn-minus" type="button">
+                                                        <i class="fa fa-minus"></i>
+                                                    </a>
+                                                </div>
+
+                                                <input type="text" style="text-align:center" class="form-control" value="@item.Quantity">
+                                                <div class="input-group-append">
+                                                    <a asp-action="Tang" asp-route-giohangId="@item.Id" style="min-width: 26px"
+                                                       class="btn-plus" type="button">
+                                                        <i class="fa fa-plus"></i>
+                                                    </a>
+                                                </div>
+
+                                            </div>
+                                        </td>
+                                        <td class="total-col">@String.Format("{0:0,0}", item.FoodPrice) VND</td>
+                                        <td class="remove-col"><a asp-action="Xoa" asp-route-giohangId="@item.Id" class="btn-remove"><i class="fa fa-trash"></i></a></td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4">
+                <div class="cart-page-inner">
+                    <div class="row">
+
+                        <div class="col-md-12">
+                            <div class="cart-summary">
+                                <div class="cart-content">
+                                    <h1>Cart Summary</h1>
+                                    <p>Total<span>@String.Format("{0:0,0}",Model.HoaDon.Total) VND</span></p>
+
+
+                                </div>
+                                <div class="cart-btn">
+
+                                    <a asp-controller="GioHang" asp-action="ThanhToan" class="btn btn-primary">Checkout</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!-- Cart End -->
+

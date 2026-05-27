@@ -1,0 +1,86 @@
+﻿@{
+    ViewData["Title"] = "Quản Lý Đơn Hàng";
+    Layout = "~/Views/Shared/_LayoutAdmin.cshtml";
+}
+@model IEnumerable<HoaDon>
+<div class="container">
+    <table class="table">
+        <thead>
+            <tr>
+                
+                <th>Name</th>
+                <th>Phone Number</th>
+                <th>Address</th>
+                <th>Order Status</th>
+                <th>Total</th>
+
+            </tr>
+        </thead>
+        @foreach (var item in Model)
+        {
+            <tbody>
+                <tr>
+                    
+                    <td>@item.Name</td>
+                    <td>@item.PhoneNumber</td>
+                    <td>@item.Address</td>
+                    <td>@item.OrderStatus</td>
+                    <td>@item.Total</td>
+                    <td width="40%">
+
+                        <button class="btn btn-info" onclick="updateOrderStatus(@item.Id)">Xác nhận đơn hàng</button>
+                        <button class="btn btn-danger" onclick="deleteOrder(@item.Id)">Xóa</button>
+                    </td>
+
+                </tr>
+            </tbody>
+        }
+    </table>
+    
+</div>
+
+<script>
+    function updateOrderStatus(id) {
+        $.ajax({
+            type: "POST",
+            url: '/Admin/DonHang/UpdateOrderStatus/' + id,
+            success: function () {
+                location.reload(); 
+            },
+            error: function () {
+                alert('Có lỗi xảy ra khi cập nhật trạng thái đơn hàng.');
+            }
+        });
+    }
+</script>
+
+
+<script>
+    function updateOrderStatus(id) {
+        $.ajax({
+            type: "POST",
+            url: '/Admin/DonHang/UpdateOrderStatus/' + id,
+            success: function () {
+                location.reload();
+            },
+            error: function () {
+                alert('Có lỗi xảy ra khi cập nhật trạng thái đơn hàng.');
+            }
+        });
+    }
+
+    function deleteOrder(id) {
+        if (confirm('Bạn có chắc chắn muốn xóa đơn hàng này không?')) {
+            $.ajax({
+                type: "POST",
+                url: '/Admin/DonHang/Delete/' + id,
+                success: function () {
+                    location.reload();
+                },
+                error: function () {
+                    alert('Có lỗi xảy ra khi xóa đơn hàng.');
+                }
+            });
+        }
+    }
+</script>

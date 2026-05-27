@@ -1,0 +1,184 @@
+﻿
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@model IEnumerable<ThucAn>
+
+<!-- Main Slider Start -->
+<div class="header">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-5 mx-auto text-center">
+                <div class="header-slider normal-slider">
+                    <div class="header-slider-item">
+                        <img src="~/img/slider1.jpg" alt="Slider Image" />
+                        
+                    </div>
+                    <div class="header-slider-item">
+                        <img src="~/img/slider2.jpg" alt="Slider Image" />
+                        
+                    </div>
+                    <div class="header-slider-item">
+                        <img src="~/img/slider3.jpg" alt="Slider Image" />
+                        <div class="header-slider-caption">
+                            <p>Mua ngay</p>
+                            <a asp-area="Customer" asp-controller="Home" asp-action="Food" class="btn"><i class="fa fa-shopping-cart"></i>Mua ngay</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mx-auto text-center">
+                <div class="header-img">
+                    <div class="img-item">
+                        <img src="~/img/category1.jpg" />
+                        <a asp-area="Customer" asp-controller="Home" asp-action="Food" class="img-text">
+                            <p>Đặt ngay</p>
+                        </a>
+                    </div>
+                    <div class="img-item">
+                        <img src="~/img/category2.jpg" />
+                        <a asp-area="Customer" asp-controller="Home" asp-action="Food" class="img-text">
+                            <p>Đặt ngay</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Main Slider End -->
+<!-- Brand Start -->
+<div class="brand">
+    <div class="container-fluid">
+        <div class="brand-slider">
+            <div class="brand-item"><img src="~/img/brand-1.png" alt=""></div>
+            <div class="brand-item"><img src="~/img/brand-2.png" alt=""></div>
+            <div class="brand-item"><img src="~/img/brand-3.png" alt=""></div>
+            <div class="brand-item"><img src="~/img/brand-4.png" alt=""></div>
+            <div class="brand-item"><img src="~/img/brand-5.png" alt=""></div>
+            <div class="brand-item"><img src="~/img/brand-6.png" alt=""></div>
+        </div>
+    </div>
+</div>
+<!-- Brand End -->
+<!-- Feature Start-->
+<div class="feature">
+    <div class="container-fluid">
+        <div class="row align-items-center">
+            <div class="col-lg-4 col-md-6 feature-col">
+                <div class="feature-content">
+                    <i class="fab fa-cc-mastercard"></i>
+                    <h2>Đặt hàng dễ dàng tiện lợi</h2>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 feature-col">
+                <div class="feature-content">
+                    <i class="fa fa-truck"></i>
+                    <h2>Giao hàng nhanh chóng</h2>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 feature-col">
+                <div class="feature-content">
+                    <i class="fa fa-comments"></i>
+                    <h2>Hỗ trợ 24/7</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Feature End-->
+<!-- Category Start-->
+<div class="category">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-3">
+                <div class="category-item ch-400">
+                    <img src="~/img/category3.jpg" />
+                    <a asp-area="Customer" asp-controller="Home" asp-action="Food" class="category-name">
+                        <p>Đặt ngay</p>
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="category-item ch-250">
+                    <img src="~/img/category4.jpg" />
+                    <a asp-area="Customer" asp-controller="Home" asp-action="Food" class="category-name">
+                        <p>Đặt ngay</p>
+                    </a>
+                </div>
+                <div class="category-item ch-150">
+                    <img src="~/img/category5.jpg" />
+                    <a asp-area="Customer" asp-controller="Home" asp-action="Food" class="category-name">
+                        <p>Đặt ngay</p>
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="category-item ch-150">
+                    <img src="~/img/category6.jpg" />
+                    <a asp-area="Customer" asp-controller="Home" asp-action="Food" class="category-name">
+                        <p>Đặt ngay</p>
+                    </a>
+                </div>
+                <div class="category-item ch-250">
+                    <img src="~/img/category7.jpg" />
+                    <a asp-area="Customer" asp-controller="Home" asp-action="Food" class="category-name">
+                        <p>Đặt ngay</p>
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="category-item ch-400">
+                    <img src="~/img/category8.jpg" />
+                    <a asp-area="Customer" asp-controller="Home" asp-action="Food" class="category-name">
+                        <p>Đặt ngay</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Category End-->
+
+<!-- Featured Product Start -->
+<div class="featured-product product">
+    <div class="container-fluid">
+        <div class="section-header">
+            <h1>Các món ăn nổi bật</h1>
+        </div>
+
+
+        <div class="row align-items-center product-slider product-slider-4">
+            @foreach (var thucan in Model)
+            {
+                <div class="col-lg-3">
+                    <div class="product-item">
+                        <div class="product-title">
+                            
+                            <a asp-action="Details" asp-route-thucanId="@thucan.Id">@thucan.Name</a>
+                        </div>
+                        <div class="product-image">
+                            <a asp-action="Details" asp-route-thucanId="@thucan.Id">
+                                <img src=" @thucan.ImageUrl" alt="Food Image" />
+                            </a>
+                            
+                        </div>
+                        <div class="product-price">
+                            <h3><span>$</span>@thucan.Price</h3>
+                            
+                        </div>
+                    </div>
+                </div>
+
+            }
+            
+        </div>
+    </div>
+</div>
+<!-- Featured Product End -->
+
+
+
+
